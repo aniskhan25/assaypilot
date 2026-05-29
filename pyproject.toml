@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "assaypilot"
+version = "0.1.0"
+description = "Minimal OpenADMET ExpansionRx few-shot transfer benchmark"
+requires-python = ">=3.10"
+dependencies = [
+  "datasets",
+  "matplotlib",
+  "numpy",
+  "pandas",
+  "pyarrow",
+  "pyyaml",
+  "rdkit",
+  "scikit-learn",
+  "scipy",
+  "seaborn",
+  "torch",
+  "tqdm",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

@@ -1,0 +1,12 @@
+data/raw/
+data/processed/
+outputs/**
+!outputs/.gitkeep
+logs/
+.cache/
+__pycache__/
+.pycache/
+*.py[cod]
+.DS_Store
+.venv/
+env/

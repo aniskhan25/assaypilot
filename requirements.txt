@@ -1,0 +1,13 @@
+datasets
+matplotlib
+numpy
+pandas
+pyarrow
+pyyaml
+rdkit
+scikit-learn
+scipy
+seaborn
+torch
+tqdm
+

@@ -1,0 +1,43 @@
+data_dir: data
+output_dir: outputs/smoke
+fingerprint:
+  radius: 2
+  n_bits: 2048
+benchmark:
+  n_shots: [10]
+  seeds: [0]
+  max_target_tasks: 2
+  use_provided_split: true
+  split_seed: 0
+  test_fraction: 0.2
+  val_size: 128
+  min_task_labels: 100
+methods:
+  - none
+  - all
+  - random
+  - agent
+random:
+  k: 3
+agent:
+  k: 3
+  weights:
+    corr: 0.50
+    chem: 0.30
+    size: 0.20
+  min_overlap_for_corr: 5
+  max_source_for_chem: 2000
+model:
+  hidden_dim: 256
+  embedding_dim: 128
+  dropout: 0.10
+training:
+  device: cpu
+  batch_size: 128
+  pretrain_epochs: 5
+  finetune_epochs: 10
+  patience: 5
+  lr_pretrain: 0.001
+  lr_finetune: 0.0005
+  weight_decay: 0.0001
+  freeze_encoder: true

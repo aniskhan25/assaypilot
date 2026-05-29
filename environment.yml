@@ -1,0 +1,21 @@
+name: assaypilot
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.11
+  - datasets
+  - matplotlib
+  - numpy
+  - pandas
+  - pyarrow
+  - pyyaml
+  - rdkit
+  - scikit-learn
+  - scipy
+  - seaborn
+  - tqdm
+  - pip
+  - pip:
+      - torch
+

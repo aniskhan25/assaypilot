@@ -1,0 +1,43 @@
+data_dir: data
+output_dir: outputs/minimal
+fingerprint:
+  radius: 2
+  n_bits: 2048
+benchmark:
+  n_shots: [10, 20, 50]
+  seeds: [0, 1, 2]
+  max_target_tasks: null
+  use_provided_split: true
+  split_seed: 0
+  test_fraction: 0.2
+  val_size: 128
+  min_task_labels: 100
+methods:
+  - none
+  - all
+  - random
+  - agent
+random:
+  k: 3
+agent:
+  k: 3
+  weights:
+    corr: 0.50
+    chem: 0.30
+    size: 0.20
+  min_overlap_for_corr: 5
+  max_source_for_chem: 2000
+model:
+  hidden_dim: 512
+  embedding_dim: 256
+  dropout: 0.10
+training:
+  device: cuda
+  batch_size: 256
+  pretrain_epochs: 80
+  finetune_epochs: 150
+  patience: 15
+  lr_pretrain: 0.001
+  lr_finetune: 0.0005
+  weight_decay: 0.0001
+  freeze_encoder: true
